@@ -6,6 +6,14 @@
 
 %%%%%%%%%%%%%%%%% Under Review
 
+@article{Nguyen_ACC2026,
+	author = {A. T. Nguyen and Q. Zhu},
+	journal = {American Control Conference (Submitted)},
+	title = {Divergence-based Safety Measure for Large Language Models via Rational Inattention},
+	abstract = {This paper proposes a divergence-based safety measure for large language models (LLMs) under embedding-input attacks. The proposed measure quantifies the worst-case Kullback--Leibler divergence between the clean and attacked LLMs' output distributions, subject to a stealthiness constraint. This constraint is constructed by leveraging the equivalence between transformer attention used in LLMs and rational inattention modeling human decision-making. We analyze the proposed divergence-based safety measure by investigating perfectly undetectable attacks and deriving its upper bound through a Bregman-divergence argument. The proposed safety measure is applied to two pretrained causal language models, GPT-2 and GPT-Neo-125M, to show nontrivial output-distribution shifts, illustrating that the measure can distinguish model-level safety profiles.},
+	published={0},
+}
+
 @article{Gallo_TAC2025,
 	author = {A. Gallo and A. T. Nguyen and G. Oliva and A. M. H. Teixeira},
 	journal = {IEEE Trans. Automatic Control (Submitted)},
@@ -24,6 +32,30 @@
 
 
 %%%%%%%%%%% Up: under review
+@article{Nguyen_LCSS2026,
+  author = {A. T. Nguyen and Q. Zhu},
+  journal = {IEEE Control Systems Letters},
+  title = {Detection–Control Games under Hidden Modes: Resilience-Induced Blindness Phenomenon},
+  abstract = {This paper studies resilient control for cyber-physical systems operating under hidden degraded or compromised modes. We formulate hidden-mode detection and belief-dependent control as a game between two decision makers with different objectives: the detector seeks informative belief updates, while the controller seeks regulation performance. This objective mismatch shows why the usual separation intuition between detector design and controller design may fail, leading to a performance-reversal phenomenon induced by the resilience of the controller. For a two-mode linear Gaussian system, we theoretically characterize this phenomenon by linking the resilience margin to the log-likelihood evidence. The analysis shows that a well-performing controller with a large resilience margin can suppress mode-dependent information and slow belief adaptation, which in turn degrades the control performance. The resilience-induced blindness phenomenon and its partial mitigation through increased detector sensitivity are illustrated in numerical simulations.},
+  arxiv = {2606.29080},
+  doi = {10.1109/LCSYS.2026.3737957},
+  published = {1},
+  year = {2026}
+}
+
+
+@article{Anand_LCSS2026,
+  author = {S. C. Anand and A. T. Nguyen and G. J. Pappas},
+  journal = {IEEE Control Systems Letters},
+  title = {Attack Detection using Time Series Foundation Models},
+  abstract = {This paper addresses the problem of attack detection in cyber-physical systems, where the detector operates without any knowledge of the plant model or its structure. A remotely located plant transmits sensor measurements to an operator over a network that is under attack. We propose a model-structure-free detector based on TimesFM, a time-series foundation model developed by Google Research, which serves as a surrogate residual generator operating in a zero-shot fashion, and characterize its detection power at attack onset. To evaluate the detector against worst-case attacks, we consider model-free replay attacks and, assuming an attacker with full model knowledge, derive closed-form optimal stealthy attacks against a χ2 detector, exact for linear and first-order approximate for nonlinear systems. We show empirically, on a mass-spring system and the IEEE 14-bus power system, that attacks stealthy against the model-based detector are detected by the TimesFM-based detector, which performs comparably to or better than a trained Long Short-Term Memory baseline, without any training. We also empirically show that TimesFM predictions can substitute corrupted measurements when classical redundancy assumptions fail.},
+  arxiv = {2606.06347},
+  doi = {10.1109/LCSYS.2026.3749300},
+  published = {1},
+  year = {2026}
+}
+
+
 @article{Li_TAC2026,
 	author = {Z. Li and A. T. Nguyen and A. M. H. Teixeira and Y. Mo and K. H. Johansson},
 	journal = {IEEE Transactions on Automatic Control},
