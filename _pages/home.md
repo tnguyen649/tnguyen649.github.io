@@ -10,7 +10,7 @@ permalink: /
 
 ### Tung Nguyen is a control and cybersecurity engineer.
 
-Tung will start his postdoctoral fellowship at KTH Royal Institute of Technology, working with Prof. [Henrik Sandberg](https://scholar.google.com/citations?user=SL4QmnwAAAAJ&hl=en) and Prof. [György Dán](https://scholar.google.com/citations?user=NulsX04AAAAJ&hl=en) in January 2027. He is a recipient of the Digital Futures Postdoctoral Fellowship 2026 (worth 2.4 MSEK).
+Tung will start his postdoctoral fellowship at KTH Royal Institute of Technology, working with Prof. [Henrik Sandberg](https://scholar.google.com/citations?user=SL4QmnwAAAAJ&hl=en) and Prof. [György Dán](https://scholar.google.com/citations?user=NulsX04AAAAJ&hl=en) in January 2027. He is a recipient of the 2026 Digital Futures Postdoctoral Fellowship to lead the **CRASH** project on Cognitive Resilience And Security for Human-Cyber-Physical Systems (worth 2.4 MSEK) as a Principal Investigator.
 
 Tung obtained a PhD in Electrical Engineering from Uppsala University and worked on security in networked control systems with Prof. [André Teixeira](https://www.andre-teixeira.eu/) and Prof. [Alexander Medvedev](https://user.it.uu.se/~am/am.new.html) at the Division of Systems and Control, Department of Information Technology, Uppsala University, Sweden. Tung was one of the first members of [Uppsala Secure Learning and Control Laboratory](https://uslc-lab.github.io/).
 
